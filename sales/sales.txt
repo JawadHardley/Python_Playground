@@ -1,0 +1,11 @@
+Scenario:
+
+You have a folder called projects with multiple subfolders, each containing files (code, docs, images, etc.). You want to:
+
+Backup all folders into a backup folder (preserving structure).
+
+Move all .txt files to a separate texts folder.
+
+Delete temporary folders like __pycache__.
+
+Create a zip archive of the backup.
